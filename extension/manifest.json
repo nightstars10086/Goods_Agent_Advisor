@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Goods Agent Advisor · 京东查询",
+  "version": "0.2.0",
+  "description": "将本机导购助手连接到 Edge，仅在查询时读取扩展新建标签页的京东商品响应。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjwbd32P/feOHT7FixbSJ2I5dwIn5j0sk+Ab7OqQsW9SEt/n5DpMi/lbwM4SMNrEgL/82aQ+b9A0+fJACiAqNXb6Bc257naFqNj+Sl8YkS2HpsdVgkR4cmrZxvFYu2TC/N9Fi+nlxyPiNX06gPalxzZ52FWrTD72aAHKKB9EgkKJ4VgeXJhwMrFsHirPLXF2eHvxN95SY56Ky7r7/I/LESpLn5xI6KizzyZHRHd31Vso8xQtUmmMVahdj9LH/zKoEbAPY6urK64sQDLLoY7YPu9c5CnZ92DIUVEkETSvpbEfIpzRm+8rgeO3WgoFQSMDqowo3t2tjW/Ld7JeOnXGAbwIDAQAB",
+  "permissions": [
+    "debugger",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "京东查询 · 点击重连本地助手"
+  }
+}

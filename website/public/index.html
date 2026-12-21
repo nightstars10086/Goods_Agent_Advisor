@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goods Agent Advisor · 智选导购助手</title>
+<meta name="description" content="从选品到追价，Goods Agent Advisor 帮你整理需求、比较规格、追踪京东商品价格。Windows 桌面导购助手。">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><script defer src="/chart.js"></script>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="/"><img src="/mark.svg" width="39" height="39" alt="">Goods Agent Advisor</a>
+<nav><a href="#features">功能</a><a href="#guide">使用指南</a><a href="/privacy.html">隐私说明</a></nav>
+<a class="top" href="#demo">试看走势 ↘</a></header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<div class="label"><i></i> 智选导购助手 <span> / </span> WINDOWS</div>
+<h1>买什么，<br>什么时候<span class="accent">买。</span></h1>
+<p>说说你的预算和用途，让助手帮你比较商品、跟踪价格。等到合适的报价，再做决定。</p>
+<div class="actions"><a class="button" href="#guide">了解如何使用 <span>→</span></a><a href="#features">探索功能 ↓</a></div>
+<small>v3.0.4　·　Windows 桌面版　·　个人项目内测中</small>
+</div>
+<div id="demo">
+<div class="orbit"></div>
+<article class="card">
+<div class="bar"><span class="pulse">⌁</span> 价格追踪 <small>演示数据</small></div>
+<div class="product">
+<img src="/headphones.svg" width="94" height="94" alt="米白色头戴式耳机插画">
+<div><b>无线降噪耳机</b><small>头戴式　/　云雾白</small>
+<div class="value">¥<strong id="price">699</strong> <span id="diff">↓ ¥100</span></div></div>
+</div>
+<div class="bar time"><span id="date">12 月 12 日</span><div><button data-days="7" aria-pressed="false">7 天</button><button data-days="30" aria-pressed="true">30 天</button></div></div>
+<div class="graph"><svg id="plot" viewBox="0 0 400 154" role="img" aria-label="示例商品到手价折线图">
+<defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#aadd89" stop-opacity=".7"/><stop offset="1" stop-color="#daf8c9" stop-opacity=".05"/></linearGradient></defs>
+<path d="M0 15H400 M0 60H400 M0 105H400 M0 150H400" stroke="#d1ded6" stroke-dasharray="4 5"/>
+<path id="fill" fill="url(#fade)"/><path id="line" fill="none" stroke="#17674e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="cursor" stroke="#558c73" stroke-dasharray="3 4"/><circle id="point" fill="#134938" stroke="#c2ed91" stroke-width="4" r="7"/>
+</svg>
+<input type="range" min="0" max="29" value="29" aria-label="选择日期查看价格">
+</div><div class="axis"><span id="start">11/13</span><span id="mid">11/28</span><span>12/12</span></div>
+</article>
+<div class="toast"><span>✓</span><div>已达到目标价<small>低于设定的 ¥720</small></div></div>
+</div>
+</section>
+<section class="band" id="features"><div class="wrap">
+<h2>从一个问题，到一次好价。</h2>
+<div class="grid">
+<article><em>01</em><h3>聊清需求</h3><p>从“想买一副通勤耳机”开始。补充预算和佩戴习惯，助手会整理你的硬性条件和偏好。</p></article>
+<article><em>02</em><h3>看懂差别</h3><p>按需查询京东商品，对照型号、规格和店铺。暂时查不到的信息，会单独标出。</p></article>
+<article><em>03</em><h3>等到好价</h3><p>跟踪一件商品，或一组条件下的最低价。分开查看普通价与优惠价，达到目标时收到提醒。</p></article>
+</div></div></section>
+<section class="wrap guide" id="guide"><div><div class="label">QUICK GUIDE</div><h2>使用指南</h2></div>
+<div><details open><summary>如何开始第一次导购？</summary><p>桌面版目前处于内测阶段。安装后，在「设置 → 模型服务」中配置模型，再到导购页说出购买需求。查看实时商品需要连接 Edge 扩展。</p></details>
+<details><summary>怎样追踪价格？</summary><p>点击商品卡片上的「追踪」，填写采集间隔和目标价，预览并确认。应用在系统托盘运行时会按计划查询。在「价格」里点开曲线，即可查看当时的店铺与报价。</p></details>
+<details><summary>支持哪些平台？</summary><p>当前支持京东。多多进宝接口正在申请中。最低价仅覆盖当次核实的商品，示例图表使用模拟数据。</p></details>
+<details><summary>我的数据保存在哪里？</summary><p>会话、收藏和价格记录保存在电脑上。云端模型与调试服务会按照你的设置接收相关内容。<a href="/privacy.html">查看隐私说明 ↗</a></p></details></div></section>
+</main><footer class="wrap"><span>© 2026 Goods Agent Advisor</span><a href="/privacy.html">隐私说明 ↗</a></footer>
+</body></html>
+

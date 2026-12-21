@@ -1,0 +1,2 @@
+# Tests use standard-library unittest; no additional test framework required.
+-r requirements.txt

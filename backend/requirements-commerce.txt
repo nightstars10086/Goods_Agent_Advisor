@@ -1,0 +1,3 @@
+# Isolated read-only browser collector. The main Conda environment stays unchanged.
+playwright==1.66.0
+httpx==0.29.0
